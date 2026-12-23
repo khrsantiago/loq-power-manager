@@ -1,0 +1,15 @@
+{
+  "mode": "auto",
+  "bat_max_freq_khz": 2400000,
+  "conservation_mode": true,
+  "charge_limit_pct": 80,
+  "internal_backlight_off": false,
+  "wifi_power_save_on_bat": false,
+  "docker_manage_on_battery": true,
+  "docker_action": "stop",
+  "docker_excluded_containers": [],
+  "syncthing_manage_on_battery": false,
+  "monitor_enabled": true,
+  "monitor_interval_sec": 60,
+  "notifications_enabled": true
+}

@@ -1,0 +1,13 @@
+[Unit]
+Description=LOQ Power Manager - Lightweight Rust background power & app usage logger
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/libexec/loq-power-monitor
+Restart=on-failure
+RestartSec=10
+Nice=15
+
+[Install]
+WantedBy=default.target

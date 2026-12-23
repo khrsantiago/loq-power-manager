@@ -1,0 +1,24 @@
+[package]
+name = "loq-power-native"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "loq_power_native"
+path = "src/lib.rs"
+
+[[bin]]
+name = "loq-power-helper"
+path = "src/bin/loq_power_helper.rs"
+
+[[bin]]
+name = "loq-power-monitor"
+path = "src/bin/loq_power_monitor.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true

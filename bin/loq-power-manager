@@ -1,0 +1,21 @@
+#!/usr/bin/python3
+"""Desktop launcher for LOQ Power Manager (GTK 4.6 / Libadwaita 1.1.7)."""
+
+import os
+import sys
+
+PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC_DIR = os.path.join(PROJECT_DIR, "src")
+if SRC_DIR not in sys.path:
+    sys.path.insert(0, SRC_DIR)
+
+from ui.app import LoqPowerApp
+
+
+def main() -> int:
+    app = LoqPowerApp()
+    return app.run(sys.argv)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

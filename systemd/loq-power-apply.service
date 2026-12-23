@@ -1,0 +1,12 @@
+[Unit]
+Description=LOQ Power Manager - Apply AC/Battery policy
+After=multi-user.target tlp.service docker.service systemd-backlight@backlight:nvidia_wmi_ec_backlight.service
+Wants=tlp.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/libexec/loq-power-helper apply
+TimeoutStartSec=90
+
+[Install]
+WantedBy=multi-user.target

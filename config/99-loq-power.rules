@@ -1,0 +1,1 @@
+ACTION=="change", SUBSYSTEM=="power_supply", ENV{POWER_SUPPLY_TYPE}=="Mains", RUN+="/usr/bin/systemctl start --no-block loq-power-apply.service"

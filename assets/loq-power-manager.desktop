@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=LOQ Power Manager
+GenericName=Power Manager
+Comment=Power management, AC/battery profiles, Fn+Q, Docker, and resource tracking for Lenovo LOQ / Legion
+Exec=@PROJECT_DIR@/bin/loq-power-manager
+Icon=battery-good-symbolic
+Terminal=false
+Categories=System;Settings;Utility;
+Keywords=power;battery;energy;tlp;docker;loq;legion;lenovo;
+StartupNotify=true

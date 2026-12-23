@@ -1,0 +1,38 @@
+# Scratch & local environment
+.agent_scratch/
+.env
+*.log
+*.bak
+*.swp
+*~
+.DS_Store
+
+# Compiled Rust binaries & build artifacts
+bin/loq-power-helper
+bin/loq-power-monitor
+rust/target/
+
+# Python bytecode & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Kernel module build artifacts
+kmod/*.o
+kmod/*.ko
+kmod/*.mod
+kmod/*.mod.c
+kmod/*.mod.o
+kmod/Module.symvers
+kmod/modules.order
+kmod/.*.cmd
+kmod/.tmp_versions/
+
+# Local runtime databases / state
+*.db
+*.db-wal
+*.db-shm
+config.json
+state.json
+!config/default-config.json
